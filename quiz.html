@@ -1,0 +1,529 @@
+﻿<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz specjalizacji - WIEiK Politechnika Krakowska</title>
+  <meta name="description" content="Quiz dla kandydatow na studia II stopnia WIEiK PK. Odpowiedz na 20 pytan i poznaj najlepsza specjalizacje.">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body class="quiz-page">
+  <nav class="navbar">
+    <div class="container nav-container">
+      <div class="logo">
+        <img src="logo.png" alt="Logo WIEiK PK" class="logo-mark">
+        <span class="logo-text"><span class="pk-logo">PK</span> WIEiK</span>
+      </div>
+      <ul class="nav-links" id="navMenu">
+        <li><a href="index.html#o-nas">O Wydziale</a></li>
+        <li><a href="index.html#program">Program</a></li>
+        <li><a href="index.html#specjalnosci">Specjalno&#347;ci</a></li>
+        <li><a href="index.html#plakaty">Plakaty</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="index.html#kariera">Kariera</a></li>
+        <li><a href="index.html#rekrutacja" class="btn-nav">Rekrutacja</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Zmien tryb">
+          <span class="theme-label">Tryb nocny</span>
+        </button>
+        <button class="hamburger" aria-label="Otw&#243;rz menu" aria-expanded="false" aria-controls="navMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="quiz-hero">
+    <div class="container quiz-hero-content">
+      <div class="quiz-hero-text">
+        <span class="eyebrow">Quiz specjalizacji</span>
+        <h1>Trudny wyb&#243;r? Rozwi&#261;&#380; quiz i poznaj najlepsz&#261; &#347;cie&#380;k&#281;.</h1>
+        <p>Odpowiedz na 20 pyta&#324; i dowiedz si&#281;, w kt&#243;rej specjalizacji WIEiK najlepiej odnajdziesz swoje zainteresowania.</p>
+        <div class="quiz-hero-actions">
+          <a href="#quiz" class="btn-main">Przejd&#378; do pyta&#324;</a>
+          <a href="index.html#specjalnosci" class="btn-ghost">Poznaj specjalno&#347;ci</a>
+        </div>
+        <div class="hero-highlights">
+          <div class="highlight-card">
+            <i class="fas fa-list"></i>
+            <span>20 pyta&#324;</span>
+          </div>
+          <div class="highlight-card">
+            <i class="fas fa-bolt"></i>
+            <span>Wynik natychmiast</span>
+          </div>
+          <div class="highlight-card">
+            <i class="fas fa-compass"></i>
+            <span>4 specjalizacje</span>
+          </div>
+        </div>
+      </div>
+      <div class="quiz-hero-card">
+        <h3>Jak to dzia&#322;a?</h3>
+        <ul class="quiz-hero-list">
+          <li>Wybierz odpowiedzi, kt&#243;re najbardziej do Ciebie pasuj&#261;.</li>
+          <li>Odpowiedz na wszystkie pytania, aby zobaczy&#263; wynik.</li>
+          <li>Otrzymasz wskazanie specjalizacji wraz z kr&#243;tkim opisem.</li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <section class="quiz-section" id="quiz">
+    <div class="container">
+      <h2 class="section-title">Quiz dopasowania specjalizacji</h2>
+      <p class="section-subtitle">Odpowiedz szczerze - liczy si&#281; Twoje zainteresowanie, a nie idealna odpowied&#378;.</p>
+      <form class="quiz-form" id="quizForm">
+        <div class="quiz-grid">
+          <fieldset class="quiz-card">
+            <div class="quiz-question">1. Co najbardziej motywuje Ci&#281; w projektach technicznych?</div>
+            <label class="quiz-option">
+              <input type="radio" name="q1" value="auto" required>
+              <span>Automatyzacja linii produkcyjnych</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q1" value="ener">
+              <span>Systemy zasilania i energetyka</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q1" value="diag">
+              <span>Diagnostyka i analiza danych</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q1" value="info">
+              <span>&#321;&#261;czenie elektroniki z oprogramowaniem</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="quiz-card">
+            <div class="quiz-question">2. Wolisz pracowa&#263; nad:</div>
+            <label class="quiz-option">
+              <input type="radio" name="q2" value="auto" required>
+              <span>Robotami i liniami produkcyjnymi</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q2" value="ener">
+              <span>Sieciami elektroenergetycznymi</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q2" value="diag">
+              <span>Systemami monitoringu i diagnostyki</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q2" value="info">
+              <span>Urz&#261;dzeniami mechatronicznymi</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="quiz-card">
+            <div class="quiz-question">3. Kt&#243;re narz&#281;dzie jest Ci najbli&#380;sze?</div>
+            <label class="quiz-option">
+              <input type="radio" name="q3" value="auto" required>
+              <span>Sterowniki PLC i SCADA</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q3" value="ener">
+              <span>Symulacje sieci i obwod&#243;w</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q3" value="diag">
+              <span>Analiza sygna&#322;&#243;w i wykrywanie usterek</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q3" value="info">
+              <span>Projektowanie PCB i system&#243;w wbudowanych</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="quiz-card">
+            <div class="quiz-question">4. Najciekawszy problem do rozwi&#261;zania:</div>
+            <label class="quiz-option">
+              <input type="radio" name="q4" value="auto" required>
+              <span>Optymalizacja procesu produkcji</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q4" value="ener">
+              <span>Stabilno&#347;&#263; i niezawodno&#347;&#263; zasilania</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q4" value="diag">
+              <span>Wczesne wykrywanie usterek</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q4" value="info">
+              <span>Integracja czujnik&#243;w i oprogramowania</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="quiz-card">
+            <div class="quiz-question">5. Jaki efekt pracy daje Ci najwi&#281;ksz&#261; satysfakcj&#281;?</div>
+            <label class="quiz-option">
+              <input type="radio" name="q5" value="auto" required>
+              <span>Automatyczne uruchomienie linii</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q5" value="ener">
+              <span>Bezpieczna dystrybucja energii</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q5" value="diag">
+              <span>Przewidywanie awarii</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q5" value="info">
+              <span>Dzia&#322;aj&#261;cy prototyp urz&#261;dzenia</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="quiz-card">
+            <div class="quiz-question">6. Z jakim &#347;rodowiskiem chcesz mie&#263; kontakt?</div>
+            <label class="quiz-option">
+              <input type="radio" name="q6" value="auto" required>
+              <span>Fabryki i zak&#322;ady produkcyjne</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q6" value="ener">
+              <span>Elektrownie i sieci przesy&#322;owe</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q6" value="diag">
+              <span>Laboratoria pomiarowe</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q6" value="info">
+              <span>Pracownie prototypowania</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="quiz-card">
+            <div class="quiz-question">7. Najbardziej interesuje Ci&#281;:</div>
+            <label class="quiz-option">
+              <input type="radio" name="q7" value="auto" required>
+              <span>Industry 4.0 i IoT w produkcji</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q7" value="ener">
+              <span>OZE i magazynowanie energii</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q7" value="diag">
+              <span>Monitoring stanu urz&#261;dze&#324;</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q7" value="info">
+              <span>Robotyka i mechatronika</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="quiz-card">
+            <div class="quiz-question">8. Gdy widzisz maszyn&#281;, my&#347;lisz:</div>
+            <label class="quiz-option">
+              <input type="radio" name="q8" value="auto" required>
+              <span>Jak j&#261; zautomatyzowa&#263;</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q8" value="ener">
+              <span>Jak j&#261; zasili&#263;</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q8" value="diag">
+              <span>Jak monitorowa&#263; jej stan</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q8" value="info">
+              <span>Jak zintegrowa&#263; elektronik&#281; i software</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="quiz-card">
+            <div class="quiz-question">9. Preferujesz zadania:</div>
+            <label class="quiz-option">
+              <input type="radio" name="q9" value="auto" required>
+              <span>Integracja urz&#261;dze&#324; i sterownik&#243;w</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q9" value="ener">
+              <span>Projektowanie instalacji elektrycznych</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q9" value="diag">
+              <span>Analiza sygna&#322;&#243;w pomiarowych</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q9" value="info">
+              <span>Projektowanie urz&#261;dze&#324; i system&#243;w wbudowanych</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="quiz-card">
+            <div class="quiz-question">10. Najbardziej poci&#261;ga Ci&#281; praca:</div>
+            <label class="quiz-option">
+              <input type="radio" name="q10" value="auto" required>
+              <span>W zespo&#322;ach wdro&#380;eniowych</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q10" value="ener">
+              <span>W firmach energetycznych</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q10" value="diag">
+              <span>W dzia&#322;ach diagnostyki</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q10" value="info">
+              <span>W R&amp;D mechatroniki</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="quiz-card">
+            <div class="quiz-question">11. Kt&#243;ra umiej&#281;tno&#347;&#263; jest dla Ciebie kluczowa?</div>
+            <label class="quiz-option">
+              <input type="radio" name="q11" value="auto" required>
+              <span>Programowanie sterownik&#243;w PLC</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q11" value="ener">
+              <span>Obliczenia i bilanse mocy</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q11" value="diag">
+              <span>Analiza danych pomiarowych</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q11" value="info">
+              <span>Projektowanie elektroniki i kodu</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="quiz-card">
+            <div class="quiz-question">12. W projektach najbardziej lubisz:</div>
+            <label class="quiz-option">
+              <input type="radio" name="q12" value="auto" required>
+              <span>Poprawia&#263; wydajno&#347;&#263; procesu</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q12" value="ener">
+              <span>Planowa&#263; system zasilania</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q12" value="diag">
+              <span>Wykrywa&#263; anomalie</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q12" value="info">
+              <span>Prototypowa&#263; i testowa&#263; urz&#261;dzenia</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="quiz-card">
+            <div class="quiz-question">13. Kt&#243;re has&#322;o brzmi najlepiej?</div>
+            <label class="quiz-option">
+              <input type="radio" name="q13" value="auto" required>
+              <span>Automatyczna fabryka</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q13" value="ener">
+              <span>Zielona energia</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q13" value="diag">
+              <span>Diagnostyka i monitoring</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q13" value="info">
+              <span>Mechatronika i IoT</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="quiz-card">
+            <div class="quiz-question">14. Twoje idealne laboratorium to:</div>
+            <label class="quiz-option">
+              <input type="radio" name="q14" value="auto" required>
+              <span>Roboty i linie produkcyjne</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q14" value="ener">
+              <span>Stanowiska zasilania i sieci</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q14" value="diag">
+              <span>Stanowiska pomiarowe i czujniki</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q14" value="info">
+              <span>Prototypowanie i testy mechatroniczne</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="quiz-card">
+            <div class="quiz-question">15. Najch&#281;tniej rozwija&#322;(a)by&#347; si&#281; w:</div>
+            <label class="quiz-option">
+              <input type="radio" name="q15" value="auto" required>
+              <span>Automatyce przemys&#322;owej</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q15" value="ener">
+              <span>Energetyce i OZE</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q15" value="diag">
+              <span>Systemach sterowania i diagnostyki</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q15" value="info">
+              <span>Infotronice i systemach wbudowanych</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="quiz-card">
+            <div class="quiz-question">16. Najbardziej interesuje Ci&#281; praca z:</div>
+            <label class="quiz-option">
+              <input type="radio" name="q16" value="auto" required>
+              <span>Robotami i sterownikami</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q16" value="ener">
+              <span>Transformatorami i sieciami</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q16" value="diag">
+              <span>Sensorami i pomiarami</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q16" value="info">
+              <span>Mikrokontrolerami i CAD</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="quiz-card">
+            <div class="quiz-question">17. Wolisz projektowa&#263;:</div>
+            <label class="quiz-option">
+              <input type="radio" name="q17" value="auto" required>
+              <span>Uk&#322;ad sterowania linii</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q17" value="ener">
+              <span>Instalacj&#281; zasilaj&#261;c&#261;</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q17" value="diag">
+              <span>System monitoringu stanu</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q17" value="info">
+              <span>Prototyp urz&#261;dzenia mechatronicznego</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="quiz-card">
+            <div class="quiz-question">18. Jakie &#347;rodowisko pracy wybierasz?</div>
+            <label class="quiz-option">
+              <input type="radio" name="q18" value="auto" required>
+              <span>Zak&#322;ad produkcyjny</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q18" value="ener">
+              <span>Operator systemu energetycznego</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q18" value="diag">
+              <span>Dzia&#322; utrzymania ruchu</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q18" value="info">
+              <span>Dzia&#322; prototypowania</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="quiz-card">
+            <div class="quiz-question">19. Co najbardziej Ci&#281; ciekawi w cyfryzacji?</div>
+            <label class="quiz-option">
+              <input type="radio" name="q19" value="auto" required>
+              <span>Automatyzacja proces&#243;w</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q19" value="ener">
+              <span>Zarz&#261;dzanie energi&#261;</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q19" value="diag">
+              <span>Analiza stanu urz&#261;dze&#324;</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q19" value="info">
+              <span>Integracja urz&#261;dze&#324; i aplikacji</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="quiz-card">
+            <div class="quiz-question">20. Zadanie marze&#324;:</div>
+            <label class="quiz-option">
+              <input type="radio" name="q20" value="auto" required>
+              <span>Uruchomienie linii z robotami</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q20" value="ener">
+              <span>Projekt farmy OZE</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q20" value="diag">
+              <span>System predykcyjnej diagnostyki</span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="q20" value="info">
+              <span>Inteligentne urz&#261;dzenie IoT</span>
+            </label>
+          </fieldset>
+        </div>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn-main btn-large">Sprawd&#378; wynik</button>
+          <a href="index.html#specjalnosci" class="btn-secondary">Wr&#243;&#263; do specjalno&#347;ci</a>
+        </div>
+
+        <div class="quiz-result" id="quiz-result" aria-live="polite">
+          <h3>Twoj wynik</h3>
+          <p>Wype&#322;nij quiz i kliknij &quot;Sprawd&#378; wynik&quot;, aby zobaczy&#263; rekomendacj&#281;.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-col">
+        <img src="logo.png" alt="Logo WIEiK PK" class="footer-logo">
+        <h3>Wydzia&#322; In&#380;ynierii Elektrycznej i Komputerowej</h3>
+        <p>Politechnika Krakowska im. Tadeusza Ko&#347;ciuszki</p>
+      </div>
+      <div class="footer-col">
+        <h3>Kontakt</h3>
+        <p>ul. Warszawska 24, 31-155 Krak&#243;w</p>
+        <p>rekrutacja@pk.edu.pl</p>
+      </div>
+      <div class="footer-col">
+        <h3>Szybkie linki</h3>
+        <ul class="footer-links">
+          <li><a href="index.html#o-nas">O Wydziale</a></li>
+          <li><a href="index.html#program">Program</a></li>
+          <li><a href="index.html#specjalnosci">Specjalno&#347;ci</a></li>
+          <li><a href="index.html#plakaty">Plakaty</a></li>
+          <li><a href="index.html#rekrutacja">Rekrutacja</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Politechnika Krakowska. Wszelkie prawa zastrze&#380;one.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>
+
